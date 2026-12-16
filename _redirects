@@ -1,0 +1,4 @@
+# No hay rewrite general: las rutas inexistentes deben devolver 404.
+# El enlace histórico de garantía corresponde al formulario público existente.
+/hacs/garantia-reclamo/ /hacs/reclamacion/ 302
+/hacs/garantia-reclamo /hacs/reclamacion/ 302
