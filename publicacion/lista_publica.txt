@@ -1,0 +1,102 @@
+# Lista explícita de archivos públicos. Ningún archivo fuera de esta lista se publica.
+404.html
+_headers
+_redirects
+assets/Cliente.png
+assets/Cliente1.png
+assets/Cliente10.png
+assets/Cliente11.png
+assets/Cliente12.png
+assets/Cliente13.png
+assets/Cliente14.png
+assets/Cliente15.png
+assets/Cliente16.png
+assets/Cliente17.png
+assets/Cliente2.png
+assets/Cliente3.png
+assets/Cliente4.png
+assets/Cliente5.png
+assets/Cliente6.png
+assets/Cliente7.png
+assets/Cliente8.png
+assets/Cliente9.png
+assets/favicon.png
+assets/hero.jpg
+assets/hero.png
+assets/hero1.jpg
+assets/imagen No1.png
+assets/imagen No2.png
+assets/imagen No3.png
+assets/imagen No4.png
+assets/imagen No5.png
+assets/imagen No6.png
+hacs/IMG/logo_cotizacion.png
+hacs/app.js
+hacs/factura/app.js
+hacs/factura/index.html
+hacs/garantia/app.js
+hacs/garantia/index.html
+hacs/index.html
+hacs/presupuesto/app.js
+hacs/presupuesto/index.html
+hacs/reclamacion/app.js
+hacs/reclamacion/index.html
+hacs/style.css
+images/IMG-20260717-WA0016.jpg
+images/cliente1.png
+images/cliente10.png
+images/cliente11.png
+images/cliente12.png
+images/cliente13.png
+images/cliente14.png
+images/cliente15.png
+images/cliente16.png
+images/cliente17.png
+images/cliente18.png
+images/cliente2.png
+images/cliente3.png
+images/cliente4.png
+images/cliente5.png
+images/cliente6.png
+images/cliente7.png
+images/cliente8.png
+images/cliente9.png
+images/favicon.png
+images/img1.jpeg
+images/img2.jpeg
+images/img3.jpeg
+images/img4.jpeg
+images/img4_1.jpeg
+images/img5.jpeg
+images/img6.jpeg
+images/imgp1.jpeg
+images/imgp2.jpeg
+images/imgp3.jpeg
+images/imgp4.jpeg
+images/imgp5.jpeg
+images/imgp6.jpeg
+images/imgp7.jpeg
+images/imgp8.jpeg
+images/logo empresa y nombre 2.jpg
+images/logo empresa y nombre.jpg
+images/trabajo1.jpg
+images/trabajo2.jpg
+images/trabajo3.jpg
+images/trabajo4.jpg
+images/trabajo5.jpg
+images/trabajo6.jpg
+images/trabajo7.jpg
+images/trabajo7_1.jpg
+images/trabajo8.jpg
+index.html
+privacidad-laboratorio.html
+script.js
+styles.css
+validar/IMG/logo_cotizacion.png
+validar/app.js
+validar/index.html
+validar/style.css
+validar_ncf/IMG/logo_cotizacion.png
+validar_ncf/app.js
+validar_ncf/index.html
+validar_ncf/style.css

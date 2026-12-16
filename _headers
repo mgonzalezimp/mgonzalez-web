@@ -1,0 +1,33 @@
+# CSP mínima aplicada; política completa observada hasta validar todos los flujos en navegador.
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: no-referrer
+  Content-Security-Policy: base-uri 'self'; frame-ancestors 'self'; object-src 'none'; upgrade-insecure-requests
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'unsafe-hashes' 'sha256-+sI+hkh7D52hRc8df+B6KFrx7k5slReUjBndEj4i/no=' 'sha256-PG9CNg6oTfIXppX1EHe7jeDLIy+henIOCiiPT5ehyeY=' 'sha256-hSgD4L0mJbzn7vCObVxCMCglrNIJGGyv4KxIz18kY2Y=' 'sha256-qaMdXULAtg0xzv01EbmXoXPDF/IaVYBLp+bcsTEDTxg='; script-src-attr 'unsafe-hashes' 'sha256-+sI+hkh7D52hRc8df+B6KFrx7k5slReUjBndEj4i/no=' 'sha256-qaMdXULAtg0xzv01EbmXoXPDF/IaVYBLp+bcsTEDTxg='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://zhpwfbenzixgaekqkedc.supabase.co https://ivhugxvnyzbxysrpfizw.supabase.co; connect-src 'self' https://zhpwfbenzixgaekqkedc.supabase.co https://ivhugxvnyzbxysrpfizw.supabase.co wss://zhpwfbenzixgaekqkedc.supabase.co wss://ivhugxvnyzbxysrpfizw.supabase.co; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; upgrade-insecure-requests
+
+/hacs
+  Cache-Control: no-store
+
+/hacs/*
+  Cache-Control: no-store
+
+/validar
+  Cache-Control: no-store
+
+/validar/*
+  Cache-Control: no-store
+
+/validar_ncf
+  Cache-Control: no-store
+
+/validar_ncf/*
+  Cache-Control: no-store
+
+# Evita indexación del dominio temporal; el control de acceso se configura en Cloudflare.
+https://mgonzalez-web.pages.dev/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+
+https://:deployment.mgonzalez-web.pages.dev/*
+  X-Robots-Tag: noindex, nofollow, noarchive
