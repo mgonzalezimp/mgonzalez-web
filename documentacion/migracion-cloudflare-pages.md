@@ -27,6 +27,16 @@ presupuesto, factura, garantía y reclamación. También se conservan `/validar/
 | Temporal | Despliegue Netlify existente | `mgonzalez-web.pages.dev` |
 | Definitivo | `mgonzalezimp.com.do` | Mismo dominio después de validar |
 
+El nuevo `netlify.toml` raíz también fija en el origen el mismo comando verificado,
+la salida `dist` y Node `20.19.0`. Es una defensa para que una compilación de rama,
+PR o producción en Netlify publique exclusivamente la lista pública y no incorpore
+los nuevos scripts, esta documentación ni el archivo histórico desde la raíz.
+No sustituye el bloqueo de publicaciones automáticas en el panel antes de integrar
+el PR. El TOML no duplica reglas `[[headers]]`: los encabezados se toman de
+`dist/_headers`. El archivo histórico `validar/netlify.toml` se conserva intacto y
+ambos TOML quedan fuera del artefacto. La preparación agrega diez archivos de
+infraestructura; no modifica archivos funcionales existentes.
+
 Usar el plan gratuito. No activar Functions ni servicios de pago. Desactivar las
 compilaciones automáticas de producción y las ramas de preview en la configuración
 de Pages después de la preparación inicial. Cada publicación debe identificar el
@@ -112,7 +122,9 @@ distinta como sustituto del rollback registrado.
 
 La eliminación de compilaciones innecesarias y el cambio de plan Netlify solo deben
 hacerse después de confirmar estabilidad y compatibilidad del consumo de DEV_V2.
-Este cambio de repositorio no modifica planes, DNS ni configuración de servicios.
+Este cambio de repositorio no aplica cambios remotos de planes, DNS ni otros
+servicios. La configuración raíz de Netlify protege las próximas compilaciones
+del repositorio; su estado remoto de publicación se controla desde el panel.
 
 ## Validación local de esta preparación (16/12/2026)
 
